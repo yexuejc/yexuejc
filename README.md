@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3A57,100:2A6F8A&height=180&section=header&text=yexuejc&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Java%20Architect%20%C2%B7%20FinTech%20%26%20Cross-border%20Systems&descAlignY=58&descSize=15" alt="yexuejc" />
+<img src="./assets/banner.svg" width="100%" alt="yexuejc" />
 
 **11 年 Java 后端 · 对日金融系统架构 · 支付与三方平台对接**
 
@@ -51,24 +51,12 @@
 | [yipin](https://gitee.com/yexuejc/yipin) | 门店点餐外卖微信小程序模板，开箱可用 | UniApp · Java |
 | [pool-mini](https://gitee.com/yexuejc/pool-mini) | 手写数据库连接池，理解池化本质 | Java · MySQL |
 
-## GitHub 数据
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yexuejc&show_icons=true&hide_rank=true&theme=tokyonight&locale=cn&hide_title=false" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yexuejc&layout=compact&theme=tokyonight&locale=cn&langs_count=8" alt="langs" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=yexuejc&theme=tokyonight&locale=zh_Hans&hide_border=true" alt="streak" />
-
-</div>
-
 <!--
-  说明：上面三张卡片依赖第三方服务，如加载不出来可整段删除。
-  streak 卡已用官方新域名 demola（旧的 herokuapp 域名已失效）。
-  若不想暴露空数据，删掉「GitHub 数据」整节即可。
+  原「GitHub 数据」一节已移除：github-readme-stats / streak-stats 都托管在 vercel.app，
+  国内网络直接访问不了（DNS 被污染），且本账号提交较少会显示 0，不如不放。
+  需要恢复时从 git 历史里取回这段即可。
 -->
+
 
 ---
 

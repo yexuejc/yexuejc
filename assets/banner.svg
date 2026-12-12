@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="yexuejc · Java Architect">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E3A57"/>
+      <stop offset="52%" stop-color="#17506F"/>
+      <stop offset="100%" stop-color="#2A6F8A"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#7FD8E8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#7FD8E8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <ellipse cx="1000" cy="30" rx="280" ry="190" fill="url(#glow)"/>
+  <ellipse cx="150" cy="215" rx="220" ry="120" fill="#000000" opacity="0.06"/>
+  <rect x="0" y="0" width="1200" height="2" fill="url(#shine)"/>
+
+  <path d="M0 186 C 120 168 240 206 360 200 C 480 194 560 162 680 168 C 800 174 880 208 1000 204 C 1090 201 1150 186 1200 176 L1200 240 L0 240 Z" fill="#ffffff" opacity="0.07"/>
+  <path d="M0 208 C 140 194 250 222 380 216 C 520 209 600 186 720 192 C 850 198 930 224 1050 218 C 1130 214 1170 206 1200 200 L1200 240 L0 240 Z" fill="#ffffff" opacity="0.10"/>
+
+  <text x="600" y="112" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="3" fill="#ffffff">yexuejc</text>
+  <text x="600" y="152" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#CFE6EF" letter-spacing="1.4">Java Architect · FinTech &amp; Cross-border Systems</text>
+  <text x="600" y="176" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#9FC4D4" letter-spacing="2.6">CHENGDU, CHINA · 11 YEARS IN BACKEND</text>
+</svg>
